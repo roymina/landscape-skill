@@ -1,0 +1,6 @@
+interface:
+  display_name: "UE Terrain From Geodata"
+  short_description: "Build UE terrain from DEM and imagery"
+  default_prompt: "Use $ue-terrain-from-geodata to generate Unreal Engine terrain import files from a DEM, satellite imagery, center coordinate, and area size."
+policy:
+  allow_implicit_invocation: true
